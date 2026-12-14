@@ -10,6 +10,7 @@
 ### Front-End
 
 React (Next - Gatsby - Remix)<br />
+Svelte & Sveltekit<br />
 Vue (Nuxt - Gridsome)<br />
 GSAP<br />
 Framer Motion<br />
@@ -22,6 +23,7 @@ Locomotive Scroll - Lenis<br />
 
 ### CMS
 
+Payload<br />
 Sanity<br />
 Craft CMS<br />
 Strapi<br />
@@ -38,3 +40,6 @@ Docker<br />
 CI pipelines<br />
 Vercel<br />
 Netlify<br />
+Cloudflare<br />
+MQTT<br />
+Nats<br />
